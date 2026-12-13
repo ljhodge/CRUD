@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Log</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./lib/jquery-4.0.0.js"></script>
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>WORKOUT<span>LOG</span></h1>
+    <p>
+    </p>
+  </header>
+
+  <main>
+    <section class="sidebar">
+      <div class="panel">
+     <h2>Log a Workout</h2>
+     <input type="text" id="exercise" placeholder="Exercise">
+        <select id="muscleGroup">
+        <option>Chest</option>
+        <option>Back</option>
+         <option>Legs</option>
+        <option>Shoulders</option>
+          <option>Arms</option>
+        <option>Core</option>
+        </select>
+        <input type="number" id="sets" placeholder="Sets">
+        <input type="number" id="reps" placeholder="Reps">
+        <input type="number" id="weight" placeholder="Weight (lbs)">
+        <button id="addBtn">Add Workout</button>
+        <p id="message"></p>
+      </div>
+
+      <div class="panel" id="editPanel">
+        <h2>Edit Workout</h2>
+        <input type="text" id="editExercise">
+        <select id="editMuscleGroup">
+          <option>Chest</option>
+          <option>Back</option>
+          <option>Legs</option>
+          <option>Shoulders</option>
+          <option>Arms</option>
+          <option>Core</option>
+        </select>
+        <input type="number" id="editSets">
+        <input type="number" id="editReps">
+        <input type="number" id="editWeight">
+        <button id="saveBtn">Save Changes</button>
+        <button id="cancelBtn" class="secondary">Cancel</button>
+      </div>
+
+      <div class="panel" id="detailsPanel">
+     <h2>Workout Details</h2>
+     <div id="details"></div>
+    <button id="closeDetails" class="secondary">Close</button>
+      </div>
+    </section>
+
+    <section class="content">
+      <h2>My Workouts (<span id="count">0</span>)</h2>
+      <div class="wrapper" id="workoutList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Gym Workout Log</p>
+  </footer>
+</body>
+</html>
